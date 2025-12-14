@@ -1,0 +1,13 @@
+// Contact form handling
+const form = document.getElementById('contact-form');
+const status = document.getElementById('form-status');
+
+if (form) {
+    form.addEventListener('submit', async function(e) {
+        // Formspree handles submission, but we add a nice message
+        status.textContent = 'Sending...';
+        // No preventDefault needed - let it submit normally
+    });
+}
+
+// Optional: After submission (Formspree redirects by default, but you can set "ajax" in Formspree dashboard for no redirect)
