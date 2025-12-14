@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicmeng Services - Victor Miheso</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="profile.jpg" type="image/jpeg">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Vicmeng Services</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <section id="home" class="hero">
+            <img src="profile.jpg" alt="Victor Miheso - Professional Engineer" class="profile-img">
+            <h1>Victor Miheso</h1>
+            <p>A Trusted Engineer Leading Brighter Futures</p>
+            <p>Location: Nairobi, Kenya</p>
+            <a href="#services" class="btn">View Services</a>
+        </section>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a dedicated professional engineer specializing in surveys, mapping, GIS analysis, and civil/structural designs. Based in Nairobi, Kenya, I deliver reliable and innovative solutions to build brighter futures.</p>
+    </section>
+
+    <section id="services">
+        <h2>Services Offered</h2>
+        <div class="service-grid">
+            <div class="service animate">
+                <img src="https://www.gim-international.com/cache/f/6/4/a/c/f64ac66c23f491dbb0955c4c8f0600072e185890.jpeg" alt="Professional Land Surveying with Total Station">
+                <h3>Professional Surveys</h3>
+                <p>Precise topographic, boundary, and construction surveys using modern equipment.</p>
+            </div>
+            <div class="service animate">
+                <img src="https://cviog.uga.edu/_resources/images/data-technology/gis.jpg" alt="Digital Mapping and GIS on Computer">
+                <h3>Mapping</h3>
+                <p>High-quality digital and cadastral mapping for land management and planning.</p>
+            </div>
+            <div class="service animate">
+                <img src="https://gisgeography.com/wp-content/uploads/2014/07/What-Is-Geographic-Information-Systems-Featured.jpg" alt="GIS Analyst Working with Maps and Data">
+                <h3>GIS Analyst</h3>
+                <p>Advanced Geographic Information Systems for spatial analysis and decision-making.</p>
+            </div>
+            <div class="service animate">
+                <img src="https://19948058.fs1.hubspotusercontent-na1.net/hubfs/19948058/An%20image%20depicting%20the%20basic%20procedure%20of%20structural%20design.png" alt="Civil and Structural Design Blueprint">
+                <h3>Civil & Structural Designs</h3>
+                <p>Professional engineering designs for buildings, bridges, and infrastructure projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:mihesovictor4@gmail.com">mihesovictor4@gmail.com</a> | Phone: 0113800567</p>
+        <a href="https://wa.me/254113800567" class="btn whatsapp-btn" target="_blank">Chat on WhatsApp</a>
+
+        <form id="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="tel" name="phone" placeholder="Your Phone">
+            <input type="text" name="subject" placeholder="Subject" required>
+            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="form-status"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Vicmeng Services - Victor Miheso. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
